@@ -1,10 +1,13 @@
 Sector,Company Name,Industry,Symbol,Series,ISIN Code,Status
+nifty200,UPL Ltd.,Chemicals,UPL,EQ,INE628A01036,"HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=60)"
 nifty500healthcare,J.B. Chemicals & Pharmaceuticals Ltd.,Healthcare,JBCHEPHARM,EQ,INE572A01036,MAPPING_NOT_FOUND
+niftychemicals,UPL Ltd.,Chemicals,UPL,EQ,INE628A01036,"HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=60)"
 niftyenergy,Gujarat State Petronet Ltd.,Oil Gas & Consumable Fuels,GSPL,EQ,INE246F01010,MAPPING_NOT_FOUND
 niftyfinancialservicesexbank,Angel One Ltd.,Financial Services,ANGELONE,EQ,INE732I01013,MAPPING_NOT_FOUND
 niftyhousing,Tata Steel Ltd.,METALS,TATASTEEL,EQ,INE081A01012,MAPPING_NOT_FOUND
 niftyhousing,Kotak Mahindra Bank Ltd.,FINANCIAL SERVICES,KOTAKBANK,EQ,INE237A01028,MAPPING_NOT_FOUND
 niftyhousing,Housing Development Finance Corporation Ltd.,FINANCIAL SERVICES,HDFC,EQ,INE001A01036,MAPPING_NOT_FOUND
+niftylargemidcap250,UPL Ltd.,Chemicals,UPL,EQ,INE628A01036,"HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=60)"
 niftymidsmallfinancailservice,Angel One Ltd.,Financial Services,ANGELONE,EQ,INE732I01013,MAPPING_NOT_FOUND
 niftymidsmallhealthcare,J.B. Chemicals & Pharmaceuticals Ltd.,Healthcare,JBCHEPHARM,EQ,INE572A01036,MAPPING_NOT_FOUND
 niftyoilgas,Gujarat State Petronet Ltd.,Oil Gas & Consumable Fuels,GSPL,EQ,INE246F01010,MAPPING_NOT_FOUND
@@ -12,4 +15,5 @@ niftypharma,J.B. Chemicals & Pharmaceuticals Ltd.,Healthcare,JBCHEPHARM,EQ,INE57
 nifty500,Akzo Nobel India Ltd.,Consumer Durables,AKZOINDIA,EQ,INE133A01011,MAPPING_NOT_FOUND
 nifty500,Gujarat State Petronet Ltd.,Oil Gas & Consumable Fuels,GSPL,EQ,INE246F01010,MAPPING_NOT_FOUND
 nifty500,J.B. Chemicals & Pharmaceuticals Ltd.,Healthcare,JBCHEPHARM,EQ,INE572A01036,MAPPING_NOT_FOUND
+nifty500,UPL Ltd.,Chemicals,UPL,EQ,INE628A01036,"HTTPSConnectionPool(host='api.upstox.com', port=443): Read timed out. (read timeout=60)"
 Nifty India Internet Index,AvenuesAI Ltd.,Financial Services,CCAVENUE,EQ,INE483S01020,MAPPING_NOT_FOUND
